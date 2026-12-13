@@ -1,5 +1,7 @@
 # CyberCore
 
+![CyberCore](captura.png)
+
 Aplicação gráfica de monitorização e controlo do sistema para **Arch Linux**, escrita em Python com PySide6. Tem um tema cyberpunk (cyan e rosa sobre fundo escuro) e foi pensada para funcionar bem com o Hyprland.
 
 ## Funcionalidades
